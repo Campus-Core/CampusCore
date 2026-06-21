@@ -1,0 +1,10 @@
+{
+  "name": "abes-blueprint",
+  "version": "1.0.0",
+  "description": "A frontend-only academic repository for ABES autonomous batch students.",
+  "private": true,
+  "scripts": {
+    "start": "node server.mjs",
+    "serve": "node server.mjs"
+  }
+}
